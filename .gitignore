@@ -1,0 +1,4 @@
+*.exe
+# Ignore build output folders
+dist/
+build/
